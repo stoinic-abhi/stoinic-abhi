@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="loop-title loop-desc">
+  <title id="loop-title">How I work through each chapter</title>
+  <desc id="loop-desc">A loop of six steps: understand, write it myself, experiment, debug, practise, then commit. After committing, the loop starts again with the next chapter.</desc>
+
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#D3DFD8" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .sans  { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  </style>
+
+  <rect x="1" y="1" width="758" height="398" rx="18" fill="#EEF3F0" stroke="#C3D2CA" stroke-width="2"/>
+  <rect x="1" y="1" width="758" height="398" rx="18" fill="url(#grid)"/>
+
+  <!-- the track, clockwise: top left to right, back along the bottom -->
+  <path d="M200 120 H560 A85 85 0 0 1 560 290 H200 A85 85 0 0 1 200 120 Z" fill="none" stroke="#5B6E7A" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <polygon points="633,198 657,198 645,218" fill="#5B6E7A"/>
+  <polygon points="103,212 127,212 115,192" fill="#5B6E7A"/>
+
+  <text x="380" y="214" class="serif" font-size="26" fill="#3F5360" text-anchor="middle">then the next chapter</text>
+
+  <!-- nodes -->
+  <g class="sans" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <circle cx="200" cy="120" r="25" fill="#10243A"/><text x="200" y="128">1</text>
+    <circle cx="380" cy="120" r="25" fill="#10243A"/><text x="380" y="128">2</text>
+    <circle cx="560" cy="120" r="25" fill="#10243A"/><text x="560" y="128">3</text>
+    <circle cx="560" cy="290" r="25" fill="#10243A"/><text x="560" y="298">4</text>
+    <circle cx="380" cy="290" r="25" fill="#10243A"/><text x="380" y="298">5</text>
+    <circle cx="200" cy="290" r="25" fill="#168A63"/><text x="200" y="298">6</text>
+  </g>
+
+  <!-- labels -->
+  <g class="sans" font-size="24" font-weight="600" fill="#10243A" text-anchor="middle">
+    <text x="200" y="68">Understand</text>
+    <text x="380" y="68">Write it myself</text>
+    <text x="560" y="68">Experiment</text>
+    <text x="560" y="354">Debug</text>
+    <text x="380" y="354">Practise</text>
+    <text x="200" y="354">Commit</text>
+  </g>
+</svg>
