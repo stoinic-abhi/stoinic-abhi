@@ -2,7 +2,7 @@
   <img src="assets/hero.svg" width="900" alt="Abhishek Jangra, aspiring software developer. A Python prompt types print(&quot;Hello, World!&quot;) and prints the result.">
 </p>
 
-I'm Abhishek, an aspiring software developer from India. I'm at the very start of this path, and this page is where I keep an honest record of it: what I'm studying, what I've pushed to GitHub, and what comes next.
+I'm Abhishek, an aspiring software developer from India. I'm at the very start of this path, and this page is where I keep an honest record of it: what I'm studying, what I push to GitHub, and what comes next.
 
 I'm not presenting myself as an expert. I'd rather show the work than claim the skill.
 
@@ -10,13 +10,7 @@ Find me on [LinkedIn](https://www.linkedin.com/in/abhishek-jangra-dev/). The cod
 
 ## What I'm learning right now
 
-Python, through CodeWithHarry's Python course. I go chapter by chapter, and every chapter ends with a practice set that I try to solve before looking at any solution.
-
-<p align="center">
-  <img src="assets/chapter-log.svg" width="900" alt="Chapter log for python-learning-journey, as of December 2026. Chapter 1 and Chapter 2 each have lesson code and a practice set in the repository. Chapter 3 is up next.">
-</p>
-
-<sub>A snapshot I update by hand, dated in the image.</sub>
+Python, through CodeWithHarry's Python course. I go chapter by chapter, and every chapter ends with a practice set that I try to solve before looking at any solution. Chapters are added to my repository as I finish them.
 
 ## How I work through a chapter
 
@@ -35,12 +29,9 @@ Python, through CodeWithHarry's Python course. I go chapter by chapter, and ever
 
 **[python-learning-journey](https://github.com/stoinic-abhi/python-learning-journey)** is a chapter-wise collection of my Python learning journey, including practice exercises, code examples, notes, and experiments.
 
-Each chapter has a folder for lesson code and a matching practice-set folder, marked PS. Jump straight in:
-
-| Chapter | Lesson code | Practice set |
-| :-- | :-- | :-- |
-| Chapter 1 | [CHAPTER 1](https://github.com/stoinic-abhi/python-learning-journey/tree/main/CHAPTER%201) | [CHAPTER 1 - PS](https://github.com/stoinic-abhi/python-learning-journey/tree/main/CHAPTER%201%20-%20PS) |
-| Chapter 2 | [CHAPTER 2](https://github.com/stoinic-abhi/python-learning-journey/tree/main/CHAPTER%202) | [CHAPTER 2 - PS](https://github.com/stoinic-abhi/python-learning-journey/tree/main/CHAPTER%202%20-%20PS) |
+<p align="center">
+  <img src="assets/repo-map.svg" width="720" alt="Every chapter has two folders: CHAPTER n for lesson code, and CHAPTER n - PS for my practice-set solutions.">
+</p>
 
 ## Where this is heading
 

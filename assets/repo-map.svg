@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">How python-learning-journey is organised</title>
+  <desc id="map-desc">Every chapter has two folders: one for lesson code, named CHAPTER n, and one for practice-set solutions, named CHAPTER n - PS.</desc>
+
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#D3DFD8" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+  </style>
+
+  <rect x="1" y="1" width="718" height="248" rx="18" fill="#EEF3F0" stroke="#C3D2CA" stroke-width="2"/>
+  <rect x="1" y="1" width="718" height="248" rx="18" fill="url(#grid)"/>
+
+  <!-- lesson folder -->
+  <rect x="40" y="40" width="300" height="130" rx="12" fill="#FBFDFC" stroke="#10243A" stroke-width="2"/>
+  <text x="64" y="94" class="mono" font-size="26" font-weight="700" fill="#10243A">CHAPTER n</text>
+  <text x="64" y="134" class="sans" font-size="22" fill="#3F5360">Lesson code</text>
+
+  <!-- practice-set folder -->
+  <rect x="380" y="40" width="300" height="130" rx="12" fill="#FBFDFC" stroke="#168A63" stroke-width="2"/>
+  <text x="404" y="94" class="mono" font-size="26" font-weight="700" fill="#10243A">CHAPTER n - PS</text>
+  <text x="404" y="134" class="sans" font-size="22" fill="#3F5360">Practice-set solutions</text>
+
+  <text x="360" y="218" class="sans" font-size="22" fill="#3F5360" text-anchor="middle">One pair of folders for every chapter</text>
+</svg>
