@@ -1,88 +1,44 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" width="900" alt="Abhishek Jangra, aspiring software developer. A Python prompt types print(&quot;Hello, World!&quot;) and prints the result.">
+</p>
 
-<img src="./assets/hero.gif" alt="Abhishek Jangra — developer identity banner" width="100%">
+I'm Abhishek, an aspiring software developer from India. I'm at the start of this path, and this page is where I keep an honest record of it: what I'm studying, what I've pushed to GitHub, and what comes next.
 
-<img src="./assets/mark.svg" width="58" alt="Stoinic mark">
+I'm not presenting myself as an expert. I'd rather show the work than claim the skill.
 
-# ABHISHEK JANGRA
+You can find me on [LinkedIn](https://www.linkedin.com/in/abhishek-jangra-dev/), and the code is on [GitHub](https://github.com/stoinic-abhi).
 
-**Software development · Computer science · Building in public**
+## What I'm learning right now
 
-[![GitHub](https://img.shields.io/badge/GitHub-stoinic--abhi-111318?style=flat-square&logo=github&logoColor=white)](https://github.com/stoinic-abhi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111318?style=flat-square&logo=linkedin&logoColor=8b7cff)](https://www.linkedin.com/in/abhishek-jangra-dev/)
+Python, through CodeWithHarry's Python course. I go chapter by chapter: watch the lesson, write the code myself, solve the practice set, then push it.
 
-</div>
+<p align="center">
+  <img src="assets/chapter-log.svg" width="900" alt="Chapter log for python-learning-journey. Chapter 1 and Chapter 2 each have lesson code and a practice set in the repository. Chapter 3 is up next.">
+</p>
 
----
+This graphic is a hand-kept log, not a live widget. I update it when a new chapter lands in the repository.
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## The repository
 
-### 01 / THE PERSON
+**[python-learning-journey](https://github.com/stoinic-abhi/python-learning-journey)** is a chapter-wise collection of my Python learning journey, including practice exercises, code examples, notes, and experiments.
 
-I'm Abhishek — an aspiring software developer documenting the process of learning computer science, writing code, and turning ideas into working products.
+Each chapter has a folder for the lesson code and a matching practice-set folder, marked PS.
 
-I believe in learning by building: understand a concept, experiment with it, make mistakes, improve the implementation, and share the progress.
+## Where this is heading
 
-</td>
-<td width="42%" valign="top">
+<p align="center">
+  <img src="assets/learning-trail.svg" width="720" alt="Learning trail. Learning now: Python. Using as I go: Git and GitHub. Planned and not started: C++, data structures and algorithms, SQL and databases, web development, and software engineering fundamentals.">
+</p>
 
-### 02 / RIGHT NOW
+Python is the only thing on this trail I'm actively studying. I'm picking up Git and GitHub by using them to keep this record, and I write code in VS Code. Everything marked planned is an intention, not a skill I'm claiming, and the order isn't fixed.
 
-- Learning **Python** fundamentals
-- Practising problem-solving
-- Building a consistent GitHub habit
-- Exploring software development tools
-- Turning small experiments into projects
+## How I work
 
-</td>
-</tr>
-</table>
+- I learn by building, not only by watching.
+- I'd rather be consistent than fast, and I don't take shortcuts.
+- I try to understand a concept before I copy any code.
+- I document progress so I can see it.
+- I improve by experimenting, and I treat errors as information.
+- I want to build things that solve real problems.
 
-## 03 / SELECTED WORK
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**PYTHON / LEARNING JOURNEY**
-
-A chapter-wise record of my Python learning, practice exercises, notes, and small experiments.
-
-[↗ Explore repository](https://github.com/stoinic-abhi/python-learning-journey)
-
-</td>
-<td width="50%" valign="top">
-
-**BUILD / EXPERIMENTS**
-
-A space for projects, prototypes, and practical experiments as I develop my skills.
-
-[↗ Explore my repositories](https://github.com/stoinic-abhi?tab=repositories)
-
-</td>
-</tr>
-</table>
-
-## 04 / TOOLBOX
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Python, Git, GitHub and VS Code" />
-</div>
-
-<sub>Tools I am actively learning and using. This list will grow with real experience.</sub>
-
-## 05 / PRINCIPLES
-
-`STAY CURIOUS` &nbsp; / &nbsp; `BUILD CONSISTENTLY` &nbsp; / &nbsp; `LEARN IN PUBLIC`
-
----
-
-<div align="center">
-
-**One commit at a time. One idea at a time.**
-
-<sub>Designed as a living record of the journey — not a list of claims.</sub>
-
-</div>
+If you're at a similar stage, or you have advice for someone who is, I'd be glad to hear from you on [LinkedIn](https://www.linkedin.com/in/abhishek-jangra-dev/).
