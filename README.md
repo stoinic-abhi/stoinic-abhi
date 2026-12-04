@@ -1,12 +1,15 @@
 <div align="center">
 
-<img src="./assets/hero.gif" width="100%" alt="Abhishek Jangra — personal engineering profile" />
+<img src="./assets/hero.gif" alt="Abhishek Jangra — developer identity banner" width="100%">
 
-<br/>
+<img src="./assets/mark.svg" width="58" alt="Stoinic mark">
 
-<a href="https://github.com/stoinic-abhi"><img src="https://img.shields.io/badge/GitHub-stoinic--abhi-111827?style=flat-square&logo=github&logoColor=E5E7EB" alt="GitHub profile" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/abhishek-jangra-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+# ABHISHEK JANGRA
+
+**Software development · Computer science · Building in public**
+
+[![GitHub](https://img.shields.io/badge/GitHub-stoinic--abhi-111318?style=flat-square&logo=github&logoColor=white)](https://github.com/stoinic-abhi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111318?style=flat-square&logo=linkedin&logoColor=8b7cff)](https://www.linkedin.com/in/abhishek-jangra-dev/)
 
 </div>
 
@@ -14,56 +17,72 @@
 
 <table>
 <tr>
-<td width="68%" valign="top">
+<td width="58%" valign="top">
 
-### PROFILE
+### 01 / THE PERSON
 
-I'm Abhishek Jangra. I'm interested in software engineering, programming and understanding how technology works beneath the surface.
+I'm Abhishek — an aspiring software developer documenting the process of learning computer science, writing code, and turning ideas into working products.
 
-Right now, I'm building strong programming fundamentals with Python and exploring the wider foundations of computer science. I learn by writing code, testing ideas, debugging and documenting what I build.
+I believe in learning by building: understand a concept, experiment with it, make mistakes, improve the implementation, and share the progress.
 
 </td>
-<td width="32%" valign="top">
+<td width="42%" valign="top">
 
-<img src="./assets/mark.svg" width="112" alt="Stoinic Abhi monogram" />
+### 02 / RIGHT NOW
 
-**STOINIC ABHI**
-
-Personal engineering space
+- Learning **Python** fundamentals
+- Practising problem-solving
+- Building a consistent GitHub habit
+- Exploring software development tools
+- Turning small experiments into projects
 
 </td>
 </tr>
 </table>
 
-## CURRENT FOCUS
+## 03 / SELECTED WORK
 
-- **Programming** — Python and core programming concepts
-- **Problem solving** — breaking problems down and implementing solutions
-- **Computer science** — developing a foundation in the fundamentals
-- **Engineering workflow** — Git, GitHub and writing maintainable code
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## SELECTED WORK
+**PYTHON / LEARNING JOURNEY**
 
-### [Python Learning Journey ↗](https://github.com/stoinic-abhi/python-learning-journey)
+A chapter-wise record of my Python learning, practice exercises, notes, and small experiments.
 
-A chapter-wise repository of Python concepts, code implementations and practice sets based on CodeWithHarry's Ultimate Python Course. The aim is to keep the learning process organised, practical and easy to revisit.
+[↗ Explore repository](https://github.com/stoinic-abhi/python-learning-journey)
 
-## TOOLKIT
+</td>
+<td width="50%" valign="top">
 
-<div align="center">
+**BUILD / EXPERIMENTS**
 
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Python, Git, GitHub and Visual Studio Code" />
+A space for projects, prototypes, and practical experiments as I develop my skills.
 
+[↗ Explore my repositories](https://github.com/stoinic-abhi?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+## 04 / TOOLBOX
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Python, Git, GitHub and VS Code" />
 </div>
 
-## ELSEWHERE
+<sub>Tools I am actively learning and using. This list will grow with real experience.</sub>
+
+## 05 / PRINCIPLES
+
+`STAY CURIOUS` &nbsp; / &nbsp; `BUILD CONSISTENTLY` &nbsp; / &nbsp; `LEARN IN PUBLIC`
+
+---
 
 <div align="center">
 
-[GitHub](https://github.com/stoinic-abhi) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/abhishek-jangra-dev/)
+**One commit at a time. One idea at a time.**
 
-<br/>
-
-<sub>STOINIC ABHI&nbsp; / &nbsp;ABHISHEK JANGRA</sub>
+<sub>Designed as a living record of the journey — not a list of claims.</sub>
 
 </div>
